@@ -1,4 +1,4 @@
-# ⚡ HyperLogLog Implementation in C++
+# HyperLogLog Implementation in C++
 
 ![C++](https://img.shields.io/badge/C++-11%2B-blue.svg)
 ![Data Structures](https://img.shields.io/badge/Topic-Probabilistic%20Data%20Structures-success.svg)
@@ -12,7 +12,7 @@ HyperLogLog is an advanced, probabilistic data structure used to estimate the **
 
 I developed this project to demonstrate a strong foundational understanding of **algorithmic theory, bitwise manipulation, and performance-oriented programming in C++**.
 
-## 🛠️ Technical Architecture & Implementation
+## Technical Architecture & Implementation
 
 My implementation builds upon the fundamental concepts of the HyperLogLog paper with a slightly customized approach to bucket memory management. Here is a breakdown of how the data stream is processed in my code:
 
@@ -59,11 +59,4 @@ g++ -O3 hyperloglog.cpp -o hyperloglog
 * `data.txt` - Required input dataset (words/items separated by newlines).
 * `result.txt` - The output artifact generated after execution.
 
-## About The Author
 
-This repository serves as a portfolio piece showcasing my ability to translate complex theoretical data structures into working code. It highlights my proficiency in:
-* Manual bit manipulation and the standard `<bitset>` library.
-* Low-level procedural algorithmic design.
-* Understanding Big Data engineering concepts like distinct-value sketches.
-
-Feel free to explore the code!
